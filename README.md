@@ -161,3 +161,5 @@ The application is deployed on Render, making the emotion prediction system acce
 GitHub: https://github.com/deepakshet-tech
 
 Project Repository: https://github.com/deepakshet-tech/emotionprediction
+
+live link : https://emotionprediction-bxjy.onrender.com
